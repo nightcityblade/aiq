@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aiq-git"
+version = "0.1.0"
+description = "AI-powered Git intelligence — summaries, changelogs, risk detection, and code review"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "nightcityblade" }]
+keywords = ["git", "ai", "llm", "changelog", "code-review", "developer-tools"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = [
+    "click>=8.0",
+    "litellm>=1.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+aiq = "aiq.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/nightcityblade/aiq"
+Issues = "https://github.com/nightcityblade/aiq/issues"
